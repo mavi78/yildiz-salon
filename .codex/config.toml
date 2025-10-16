@@ -1,0 +1,16 @@
+windows_wsl_setup_acknowledged = true
+model = "gpt-5"
+model_reasoning_effort = "medium"
+
+[projects.'\\?\E:\yildiz-salon']
+trust_level = "trusted"
+
+[mcp_servers.context7]
+command = "cmd"
+args = ["/c", "npx", "-y", "@upstash/context7-mcp", "--api-key", "ctx7sk-e68e5cf6-3d05-42e4-b053-6ed438a88b3d"]
+env = { SystemRoot="C:\\Windows" }
+
+[mcp_servers.shadcn]
+command = "cmd"
+args = ["/c", "npx", "shadcn@latest", "mcp"]
+env = { SystemRoot="C:\\Windows" }
